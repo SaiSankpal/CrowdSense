@@ -1,0 +1,8 @@
+opencv-python
+ultralytics
+numpy
+deep-sort-realtime
+pandas
+streamlit
+plotly
+setuptools==81.0.0

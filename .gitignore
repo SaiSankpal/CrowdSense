@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+
+# Model
+models/*.pt
+
+# Large videos
+data/*.mp4
+data/*.avi
+data/*.mov
+
+# Generated outputs
+outputs/*.mp4
+outputs/*.avi
+outputs/*.csv
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/cache/
+
+.DS_Store
+Thumbs.db
